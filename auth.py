@@ -118,8 +118,6 @@ def change_password(newPassword, userid, password):
 def change_username(newUsername, userid, password):
     user = database.find_user(userid)
 
-    username = user[0]
-
     if not user:
         return False, "Account not found."
 
@@ -137,7 +135,7 @@ def change_username(newUsername, userid, password):
     if len(newUsername) < MIN_USERNAME_LENGTH:
         return False, "Username is too short!, Usernames should be 3-24 characters long."
 
-    if len(username) > MAX_USERNAME_LENGTH:
+    if len(newUsername) > MAX_USERNAME_LENGTH:
         return False, "Username is too long! Keep it under 24 characters."
 
     if not database.change_username(newUsername, userid):
