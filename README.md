@@ -8,7 +8,7 @@ To run it all you need to do is run the terminal or do python main.py in the des
 
 bcrypt, pillow, customtkinter
 
-do pip install -r -requirements.txt
+do pip install -r requirements.txt
 
 ## OPTIONAL: 
 
